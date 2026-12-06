@@ -1,5 +1,169 @@
 [
   {
+    "sha": "450f85a180ecf73de54242aa2f3663bc6c8ec73b",
+    "node_id": "C_kwDOAV-JftoAKDQ1MGY4NWExODBlY2Y3M2RlNTQyNDJhYTJmMzY2M2JjNmM4ZWM3M2I",
+    "commit": {
+      "author": {
+        "name": "regret-index",
+        "email": "cloudofregret@hotmail.com",
+        "date": "2026-12-06T21:15:20Z"
+      },
+      "committer": {
+        "name": "regret-index",
+        "email": "cloudofregret@hotmail.com",
+        "date": "2026-12-06T21:15:20Z"
+      },
+      "message": "Fix a Gulch subvault's connectivity (Odds)\n\nThe previous door substitutions for regret_index_gulch_coil_compartments\ncould roll their random wall placement to break proper map connectivity.\nThis commit splits said door substitution in half, so the guaranteed\nminimum wall count can't cut off any given compartment, and slightly\nadjusts the broken door count to compensate for this.",
+      "tree": {
+        "sha": "113840a61c6c171f11154ecdabac7607c1ab478f",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/113840a61c6c171f11154ecdabac7607c1ab478f"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/450f85a180ecf73de54242aa2f3663bc6c8ec73b",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/450f85a180ecf73de54242aa2f3663bc6c8ec73b",
+    "html_url": "https://github.com/crawl/crawl/commit/450f85a180ecf73de54242aa2f3663bc6c8ec73b",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/450f85a180ecf73de54242aa2f3663bc6c8ec73b/comments",
+    "author": {
+      "login": "regret-index",
+      "id": 17419504,
+      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/regret-index",
+      "html_url": "https://github.com/regret-index",
+      "followers_url": "https://api.github.com/users/regret-index/followers",
+      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
+      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
+      "organizations_url": "https://api.github.com/users/regret-index/orgs",
+      "repos_url": "https://api.github.com/users/regret-index/repos",
+      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/regret-index/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "regret-index",
+      "id": 17419504,
+      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/regret-index",
+      "html_url": "https://github.com/regret-index",
+      "followers_url": "https://api.github.com/users/regret-index/followers",
+      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
+      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
+      "organizations_url": "https://api.github.com/users/regret-index/orgs",
+      "repos_url": "https://api.github.com/users/regret-index/repos",
+      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/regret-index/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b6581019293130b4cc377765d289b45bd64bc1c8",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/b6581019293130b4cc377765d289b45bd64bc1c8",
+        "html_url": "https://github.com/crawl/crawl/commit/b6581019293130b4cc377765d289b45bd64bc1c8"
+      }
+    ]
+  },
+  {
+    "sha": "b6581019293130b4cc377765d289b45bd64bc1c8",
+    "node_id": "C_kwDOAV-JftoAKGI2NTgxMDE5MjkzMTMwYjRjYzM3Nzc2NWQyODliNDViZDY0YmMxYzg",
+    "commit": {
+      "author": {
+        "name": "Medrano83",
+        "email": "robertxgray@gmail.com",
+        "date": "2026-12-06T17:31:16Z"
+      },
+      "committer": {
+        "name": "Medrano83",
+        "email": "robertxgray@gmail.com",
+        "date": "2026-12-06T18:21:54Z"
+      },
+      "message": "fix: Android build\n\nNDK 28 hangs when trying to build mon-util.cc for armeabi-v7a.\nUpdating to the latest LTS version (30) solves the problem.\nI am also updating Gradle and the Android Gradle plugin to make\nStudio stop complaining.",
+      "tree": {
+        "sha": "e1f7834d67ecb8ff11f781ceeedbc6c3b66f702d",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/e1f7834d67ecb8ff11f781ceeedbc6c3b66f702d"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/b6581019293130b4cc377765d289b45bd64bc1c8",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/b6581019293130b4cc377765d289b45bd64bc1c8",
+    "html_url": "https://github.com/crawl/crawl/commit/b6581019293130b4cc377765d289b45bd64bc1c8",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/b6581019293130b4cc377765d289b45bd64bc1c8/comments",
+    "author": {
+      "login": "robertxgray",
+      "id": 9676118,
+      "node_id": "MDQ6VXNlcjk2NzYxMTg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9676118?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/robertxgray",
+      "html_url": "https://github.com/robertxgray",
+      "followers_url": "https://api.github.com/users/robertxgray/followers",
+      "following_url": "https://api.github.com/users/robertxgray/following{/other_user}",
+      "gists_url": "https://api.github.com/users/robertxgray/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/robertxgray/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/robertxgray/subscriptions",
+      "organizations_url": "https://api.github.com/users/robertxgray/orgs",
+      "repos_url": "https://api.github.com/users/robertxgray/repos",
+      "events_url": "https://api.github.com/users/robertxgray/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/robertxgray/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "robertxgray",
+      "id": 9676118,
+      "node_id": "MDQ6VXNlcjk2NzYxMTg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9676118?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/robertxgray",
+      "html_url": "https://github.com/robertxgray",
+      "followers_url": "https://api.github.com/users/robertxgray/followers",
+      "following_url": "https://api.github.com/users/robertxgray/following{/other_user}",
+      "gists_url": "https://api.github.com/users/robertxgray/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/robertxgray/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/robertxgray/subscriptions",
+      "organizations_url": "https://api.github.com/users/robertxgray/orgs",
+      "repos_url": "https://api.github.com/users/robertxgray/repos",
+      "events_url": "https://api.github.com/users/robertxgray/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/robertxgray/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6b105473ab745b1730f8933b557a69cf1027cf0a",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/6b105473ab745b1730f8933b557a69cf1027cf0a",
+        "html_url": "https://github.com/crawl/crawl/commit/6b105473ab745b1730f8933b557a69cf1027cf0a"
+      }
+    ]
+  },
+  {
     "sha": "6b105473ab745b1730f8933b557a69cf1027cf0a",
     "node_id": "C_kwDOAV-JftoAKDZiMTA1NDczYWI3NDViMTczMGY4OTMzYjU1N2E2OWNmMTAyN2NmMGE",
     "commit": {
@@ -8032,170 +8196,6 @@
         "sha": "6a253269f784640a5d0657a02210265118cc1143",
         "url": "https://api.github.com/repos/crawl/crawl/commits/6a253269f784640a5d0657a02210265118cc1143",
         "html_url": "https://github.com/crawl/crawl/commit/6a253269f784640a5d0657a02210265118cc1143"
-      }
-    ]
-  },
-  {
-    "sha": "6a253269f784640a5d0657a02210265118cc1143",
-    "node_id": "C_kwDOAV-JftoAKDZhMjUzMjY5Zjc4NDY0MGE1ZDA2NTdhMDIyMTAyNjUxMThjYzExNDM",
-    "commit": {
-      "author": {
-        "name": "Isaac Clancy",
-        "email": "ikec4@yahoo.com",
-        "date": "2026-11-19T18:17:33Z"
-      },
-      "committer": {
-        "name": "Isaac Clancy",
-        "email": "ikec4@yahoo.com",
-        "date": "2026-11-19T18:27:11Z"
-      },
-      "message": "adjust how well an xp potion reduces Hep penance\n\nIt was reducing it by an amount dependent on the old amount of skill\nexperience granted by the potion before commit 5ac987d. It now reduces\nit by an amount dependent on the equivelent amount of experience that\nyou would need to gain in order to gain the number of skill points\ngranted by the potion.",
-      "tree": {
-        "sha": "b355ff337e148a58b6b5653ed59326291c9f95aa",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/b355ff337e148a58b6b5653ed59326291c9f95aa"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/6a253269f784640a5d0657a02210265118cc1143",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/6a253269f784640a5d0657a02210265118cc1143",
-    "html_url": "https://github.com/crawl/crawl/commit/6a253269f784640a5d0657a02210265118cc1143",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/6a253269f784640a5d0657a02210265118cc1143/comments",
-    "author": {
-      "login": "WizardIke",
-      "id": 26264063,
-      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/WizardIke",
-      "html_url": "https://github.com/WizardIke",
-      "followers_url": "https://api.github.com/users/WizardIke/followers",
-      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
-      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
-      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
-      "repos_url": "https://api.github.com/users/WizardIke/repos",
-      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "WizardIke",
-      "id": 26264063,
-      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/WizardIke",
-      "html_url": "https://github.com/WizardIke",
-      "followers_url": "https://api.github.com/users/WizardIke/followers",
-      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
-      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
-      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
-      "repos_url": "https://api.github.com/users/WizardIke/repos",
-      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "0e0233f53c0379455a6d81b944b9447659dfd508",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/0e0233f53c0379455a6d81b944b9447659dfd508",
-        "html_url": "https://github.com/crawl/crawl/commit/0e0233f53c0379455a6d81b944b9447659dfd508"
-      }
-    ]
-  },
-  {
-    "sha": "0e0233f53c0379455a6d81b944b9447659dfd508",
-    "node_id": "C_kwDOAV-JftoAKDBlMDIzM2Y1M2MwMzc5NDU1YTZkODFiOTQ0Yjk0NDc2NTlkZmQ1MDg",
-    "commit": {
-      "author": {
-        "name": "Isaac Clancy",
-        "email": "ikec4@yahoo.com",
-        "date": "2026-11-19T18:06:01Z"
-      },
-      "committer": {
-        "name": "Isaac Clancy",
-        "email": "ikec4@yahoo.com",
-        "date": "2026-11-19T18:27:11Z"
-      },
-      "message": "Restore xp potion effect's skill point power scale\n\nWhen fixing experience potions to not sometimes crash, I accidentally\nremoved the power scaling from the number of skill points granted by the\npotion effect. This doesn't matter currently as it is only used with\ndefault power.",
-      "tree": {
-        "sha": "81fbf3e214cb5384c816233be0e34ca99dac9143",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/81fbf3e214cb5384c816233be0e34ca99dac9143"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/0e0233f53c0379455a6d81b944b9447659dfd508",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/0e0233f53c0379455a6d81b944b9447659dfd508",
-    "html_url": "https://github.com/crawl/crawl/commit/0e0233f53c0379455a6d81b944b9447659dfd508",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/0e0233f53c0379455a6d81b944b9447659dfd508/comments",
-    "author": {
-      "login": "WizardIke",
-      "id": 26264063,
-      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/WizardIke",
-      "html_url": "https://github.com/WizardIke",
-      "followers_url": "https://api.github.com/users/WizardIke/followers",
-      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
-      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
-      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
-      "repos_url": "https://api.github.com/users/WizardIke/repos",
-      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "WizardIke",
-      "id": 26264063,
-      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/WizardIke",
-      "html_url": "https://github.com/WizardIke",
-      "followers_url": "https://api.github.com/users/WizardIke/followers",
-      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
-      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
-      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
-      "repos_url": "https://api.github.com/users/WizardIke/repos",
-      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "5cdced558c8267d3a6d9f19eda9aac01f1e75fe9",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/5cdced558c8267d3a6d9f19eda9aac01f1e75fe9",
-        "html_url": "https://github.com/crawl/crawl/commit/5cdced558c8267d3a6d9f19eda9aac01f1e75fe9"
       }
     ]
   }

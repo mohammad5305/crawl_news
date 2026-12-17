@@ -1,5 +1,169 @@
 [
   {
+    "sha": "7d3c430a4419036cd80aabd7a3612b178edeb0b4",
+    "node_id": "C_kwDOAV-JftoAKDdkM2M0MzBhNDQxOTAzNmNkODBhYWJkN2EzNjEyYjE3OGVkZWIwYjQ",
+    "commit": {
+      "author": {
+        "name": "Isaac Clancy",
+        "email": "ikec4@yahoo.com",
+        "date": "2026-12-17T06:35:53Z"
+      },
+      "committer": {
+        "name": "Isaac Clancy",
+        "email": "ikec4@yahoo.com",
+        "date": "2026-12-17T06:35:53Z"
+      },
+      "message": "Add missing header include",
+      "tree": {
+        "sha": "edc0be990179e0c8170654a07e3034a0845b2221",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/edc0be990179e0c8170654a07e3034a0845b2221"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/7d3c430a4419036cd80aabd7a3612b178edeb0b4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/7d3c430a4419036cd80aabd7a3612b178edeb0b4",
+    "html_url": "https://github.com/crawl/crawl/commit/7d3c430a4419036cd80aabd7a3612b178edeb0b4",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/7d3c430a4419036cd80aabd7a3612b178edeb0b4/comments",
+    "author": {
+      "login": "WizardIke",
+      "id": 26264063,
+      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WizardIke",
+      "html_url": "https://github.com/WizardIke",
+      "followers_url": "https://api.github.com/users/WizardIke/followers",
+      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
+      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
+      "repos_url": "https://api.github.com/users/WizardIke/repos",
+      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "WizardIke",
+      "id": 26264063,
+      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WizardIke",
+      "html_url": "https://github.com/WizardIke",
+      "followers_url": "https://api.github.com/users/WizardIke/followers",
+      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
+      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
+      "repos_url": "https://api.github.com/users/WizardIke/repos",
+      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "97d2f56eb30f85674a44131e2404fcf8aed6e669",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/97d2f56eb30f85674a44131e2404fcf8aed6e669",
+        "html_url": "https://github.com/crawl/crawl/commit/97d2f56eb30f85674a44131e2404fcf8aed6e669"
+      }
+    ]
+  },
+  {
+    "sha": "97d2f56eb30f85674a44131e2404fcf8aed6e669",
+    "node_id": "C_kwDOAV-JftoAKDk3ZDJmNTZlYjMwZjg1Njc0YTQ0MTMxZTI0MDRmY2Y4YWVkNmU2Njk",
+    "commit": {
+      "author": {
+        "name": "Isaac Clancy",
+        "email": "ikec4@yahoo.com",
+        "date": "2026-12-16T08:36:32Z"
+      },
+      "committer": {
+        "name": "Isaac Clancy",
+        "email": "ikec4@yahoo.com",
+        "date": "2026-12-17T06:14:40Z"
+      },
+      "message": "Fix a crash on demand from crawl.delay\n\nUser defined lua could call crawl.delay with a large amount of time to\ndelay for in a loop. If the user then disconnected from the game, we\nwould immediately break out of the current call to crawl.delay, however,\nany subsequent calls to crawl.delay would run for the full duration.\nThis would delay shutdown long enough for the server to kill the\nprocess resulting in a crash.\n\nInstead, make crawl.delay always return immediately if the game is\nshutting down. Unfortunately, this doesn't work properly for local tiles\nas it doesn't receive the shutdown signal until it tries to get user\ninput.",
+      "tree": {
+        "sha": "e6cfc71e62eef1fd4388c43a6287f03722e17af7",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/e6cfc71e62eef1fd4388c43a6287f03722e17af7"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/97d2f56eb30f85674a44131e2404fcf8aed6e669",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/97d2f56eb30f85674a44131e2404fcf8aed6e669",
+    "html_url": "https://github.com/crawl/crawl/commit/97d2f56eb30f85674a44131e2404fcf8aed6e669",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/97d2f56eb30f85674a44131e2404fcf8aed6e669/comments",
+    "author": {
+      "login": "WizardIke",
+      "id": 26264063,
+      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WizardIke",
+      "html_url": "https://github.com/WizardIke",
+      "followers_url": "https://api.github.com/users/WizardIke/followers",
+      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
+      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
+      "repos_url": "https://api.github.com/users/WizardIke/repos",
+      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "WizardIke",
+      "id": 26264063,
+      "node_id": "MDQ6VXNlcjI2MjY0MDYz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26264063?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/WizardIke",
+      "html_url": "https://github.com/WizardIke",
+      "followers_url": "https://api.github.com/users/WizardIke/followers",
+      "following_url": "https://api.github.com/users/WizardIke/following{/other_user}",
+      "gists_url": "https://api.github.com/users/WizardIke/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/WizardIke/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/WizardIke/subscriptions",
+      "organizations_url": "https://api.github.com/users/WizardIke/orgs",
+      "repos_url": "https://api.github.com/users/WizardIke/repos",
+      "events_url": "https://api.github.com/users/WizardIke/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/WizardIke/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e85c7938f89e52dd112977d762b4d6f6ab31705e",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/e85c7938f89e52dd112977d762b4d6f6ab31705e",
+        "html_url": "https://github.com/crawl/crawl/commit/e85c7938f89e52dd112977d762b4d6f6ab31705e"
+      }
+    ]
+  },
+  {
     "sha": "e85c7938f89e52dd112977d762b4d6f6ab31705e",
     "node_id": "C_kwDOAV-JftoAKGU4NWM3OTM4Zjg5ZTUyZGQxMTI5NzdkNzYyYjRkNmY2YWIzMTcwNWU",
     "commit": {
@@ -8032,170 +8196,6 @@
         "sha": "ca6016467d8c403a95901aa202aef242e6f066c3",
         "url": "https://api.github.com/repos/crawl/crawl/commits/ca6016467d8c403a95901aa202aef242e6f066c3",
         "html_url": "https://github.com/crawl/crawl/commit/ca6016467d8c403a95901aa202aef242e6f066c3"
-      }
-    ]
-  },
-  {
-    "sha": "ca6016467d8c403a95901aa202aef242e6f066c3",
-    "node_id": "C_kwDOAV-JftoAKGNhNjAxNjQ2N2Q4YzQwM2E5NTkwMWFhMjAyYWVmMjQyZTZmMDY2YzM",
-    "commit": {
-      "author": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T20:35:42Z"
-      },
-      "committer": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T21:23:24Z"
-      },
-      "message": "Fix some status effects having no wizmode names\n\n(This made the duration listing confusing.)",
-      "tree": {
-        "sha": "f80f65bf489f80919d6b6a1d1487e528eb4216c9",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/f80f65bf489f80919d6b6a1d1487e528eb4216c9"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/ca6016467d8c403a95901aa202aef242e6f066c3",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/ca6016467d8c403a95901aa202aef242e6f066c3",
-    "html_url": "https://github.com/crawl/crawl/commit/ca6016467d8c403a95901aa202aef242e6f066c3",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/ca6016467d8c403a95901aa202aef242e6f066c3/comments",
-    "author": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "95d2b875410490e097a186c0e9b95024dc48e09e",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/95d2b875410490e097a186c0e9b95024dc48e09e",
-        "html_url": "https://github.com/crawl/crawl/commit/95d2b875410490e097a186c0e9b95024dc48e09e"
-      }
-    ]
-  },
-  {
-    "sha": "95d2b875410490e097a186c0e9b95024dc48e09e",
-    "node_id": "C_kwDOAV-JftoAKDk1ZDJiODc1NDEwNDkwZTA5N2ExODZjMGU5Yjk1MDI0ZGM0OGUwOWU",
-    "commit": {
-      "author": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T20:35:17Z"
-      },
-      "committer": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T21:23:24Z"
-      },
-      "message": "Tweak Xom banishment / fake banishment\n\nTo sell fake banishment a little harder, Xom does not instantly remove you\nfrom the Abyss (in fact, they did do so quickly that you normally couldn't\neven see where you landed), but will pull you out automatically a small\nnumber of turns later.\n\nAt low enough XL that you couldn't be banished normally, banishment will be\nreverted immediately after the player's first action (so that it's actually\nharmless, despite how it looks), while at higher XL it lands a small number\nof turns.\n\nThe weight of this effect is lowered a bunch, to hopefully avoid overusing\nthe joke.\n\nAt the same time, this commit makes real banishment more likely than\nbefore. (While its weight was already 1, I failed to notice other code that\neffectively divided that weight by 5, making it account for less than\n0.03% of all negative explore effects). It should still be extremely rare,\nbut not so rare that a majority of won games never encounter it.",
-      "tree": {
-        "sha": "e9c65d9a1b6ac7a2010e01114434c100d7dbf3aa",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/e9c65d9a1b6ac7a2010e01114434c100d7dbf3aa"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/95d2b875410490e097a186c0e9b95024dc48e09e",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/95d2b875410490e097a186c0e9b95024dc48e09e",
-    "html_url": "https://github.com/crawl/crawl/commit/95d2b875410490e097a186c0e9b95024dc48e09e",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/95d2b875410490e097a186c0e9b95024dc48e09e/comments",
-    "author": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "a8fee68b607f59bb50d73eee0e5e04978965adc0",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/a8fee68b607f59bb50d73eee0e5e04978965adc0",
-        "html_url": "https://github.com/crawl/crawl/commit/a8fee68b607f59bb50d73eee0e5e04978965adc0"
       }
     ]
   }

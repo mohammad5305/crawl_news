@@ -1,5 +1,87 @@
 [
   {
+    "sha": "50230048ae0021fea37f9a47519faae08dd208f6",
+    "node_id": "C_kwDOAV-JftoAKDUwMjMwMDQ4YWUwMDIxZmVhMzdmOWE0NzUxOWZhYWUwOGRkMjA4ZjY",
+    "commit": {
+      "author": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-18T20:21:12Z"
+      },
+      "committer": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-18T20:21:25Z"
+      },
+      "message": "Fix some vengeance cleanup not happening in all cases (Odds, Snakku)\n\nDue to an organizational change by 8497d8c, the vengeance cleanup daction\nwas not being scheduled when killing the 'last' vengeance marked target.\nNormally this doesn't matter, since there's nothing to clean up, but\nsplitting slime creatures can create additional marked targets (meaning\nsome can be 'left over' after hitting our desired total). Killing any of\nthese incorrectly marked targets would then crash the game.\n\nThat probably could be handled in another way (such as what I opted to use\nfor Xom's floor lock), but this is nonetheless good insurance that we can't\nget dangling vengeance statuses in some *other* way.",
+      "tree": {
+        "sha": "90081219c779c512ebb059d9285b56b4ef106d06",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/90081219c779c512ebb059d9285b56b4ef106d06"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/50230048ae0021fea37f9a47519faae08dd208f6",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/50230048ae0021fea37f9a47519faae08dd208f6",
+    "html_url": "https://github.com/crawl/crawl/commit/50230048ae0021fea37f9a47519faae08dd208f6",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/50230048ae0021fea37f9a47519faae08dd208f6/comments",
+    "author": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "dc4897609b638f1dc69954d60493d53b3b8b5dbc",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/dc4897609b638f1dc69954d60493d53b3b8b5dbc",
+        "html_url": "https://github.com/crawl/crawl/commit/dc4897609b638f1dc69954d60493d53b3b8b5dbc"
+      }
+    ]
+  },
+  {
     "sha": "dc4897609b638f1dc69954d60493d53b3b8b5dbc",
     "node_id": "C_kwDOAV-JftoAKGRjNDg5NzYwOWI2MzhmMWRjNjk5NTRkNjA0OTNkNTNiM2I4YjVkYmM",
     "commit": {
@@ -8114,88 +8196,6 @@
         "sha": "503dbf94d7700db535cccc587944f84dc52cc167",
         "url": "https://api.github.com/repos/crawl/crawl/commits/503dbf94d7700db535cccc587944f84dc52cc167",
         "html_url": "https://github.com/crawl/crawl/commit/503dbf94d7700db535cccc587944f84dc52cc167"
-      }
-    ]
-  },
-  {
-    "sha": "503dbf94d7700db535cccc587944f84dc52cc167",
-    "node_id": "C_kwDOAV-JftoAKDUwM2RiZjk0ZDc3MDBkYjUzNWNjY2M1ODc5NDRmODRkYzUyY2MxNjc",
-    "commit": {
-      "author": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T20:48:08Z"
-      },
-      "committer": {
-        "name": "DracoOmega",
-        "email": "draco.omega.dcss.dev@gmail.com",
-        "date": "2026-11-19T21:23:24Z"
-      },
-      "message": "Don't pull temporary features into the Abyss\n\nBanishment pulls some amount of nearby terrain into the Abyss alongside the\nplayer, largely for flavour / aesthetic reasons. But if temporary terrain\nwas near the player, it could also be pulled in and made permanent. This\nhad several odd effects on some terrain whose function expected it to be\ntemporary. For instance, dragon veins could be used repeatedly without\nvanishing and ice thorns would cause a crash when triggered (as it tried to\npull up the map marker representing its ownership and power, which didn't\nactually exist on this floor).\n\nInstead, only grab the underlying terrain.",
-      "tree": {
-        "sha": "4b441156d7e9b1028431ae3a668abea3854daa42",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/4b441156d7e9b1028431ae3a668abea3854daa42"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/503dbf94d7700db535cccc587944f84dc52cc167",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/503dbf94d7700db535cccc587944f84dc52cc167",
-    "html_url": "https://github.com/crawl/crawl/commit/503dbf94d7700db535cccc587944f84dc52cc167",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/503dbf94d7700db535cccc587944f84dc52cc167/comments",
-    "author": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "DracoOmega",
-      "id": 12538566,
-      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/DracoOmega",
-      "html_url": "https://github.com/DracoOmega",
-      "followers_url": "https://api.github.com/users/DracoOmega/followers",
-      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
-      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
-      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
-      "repos_url": "https://api.github.com/users/DracoOmega/repos",
-      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "76378d5deb2a801e02127fec84b499baf1f31a11",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/76378d5deb2a801e02127fec84b499baf1f31a11",
-        "html_url": "https://github.com/crawl/crawl/commit/76378d5deb2a801e02127fec84b499baf1f31a11"
       }
     ]
   }

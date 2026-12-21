@@ -1,5 +1,907 @@
 [
   {
+    "sha": "695aa31f95118cdfb28a3d55565209aff53e343c",
+    "node_id": "C_kwDOAV-JftoAKDY5NWFhMzFmOTUxMThjZGZiMjhhM2Q1NTU2NTIwOWFmZjUzZTM0M2M",
+    "commit": {
+      "author": {
+        "name": "hellmonk",
+        "email": "nldehaan91@gmail.com",
+        "date": "2026-12-21T23:14:42Z"
+      },
+      "committer": {
+        "name": "hellmonk",
+        "email": "nldehaan91@gmail.com",
+        "date": "2026-12-21T23:14:42Z"
+      },
+      "message": "Fix an instance of no-warning penance\n\nThis is a bit hacky, but I can't find a better place to do it.\nCloses #5611",
+      "tree": {
+        "sha": "f7d8dabc597d1f48f23a12fba0f85c1d0cbaa772",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/f7d8dabc597d1f48f23a12fba0f85c1d0cbaa772"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/695aa31f95118cdfb28a3d55565209aff53e343c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/695aa31f95118cdfb28a3d55565209aff53e343c",
+    "html_url": "https://github.com/crawl/crawl/commit/695aa31f95118cdfb28a3d55565209aff53e343c",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/695aa31f95118cdfb28a3d55565209aff53e343c/comments",
+    "author": {
+      "login": "Hellmonk",
+      "id": 16345521,
+      "node_id": "MDQ6VXNlcjE2MzQ1NTIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16345521?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Hellmonk",
+      "html_url": "https://github.com/Hellmonk",
+      "followers_url": "https://api.github.com/users/Hellmonk/followers",
+      "following_url": "https://api.github.com/users/Hellmonk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Hellmonk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Hellmonk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Hellmonk/subscriptions",
+      "organizations_url": "https://api.github.com/users/Hellmonk/orgs",
+      "repos_url": "https://api.github.com/users/Hellmonk/repos",
+      "events_url": "https://api.github.com/users/Hellmonk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Hellmonk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Hellmonk",
+      "id": 16345521,
+      "node_id": "MDQ6VXNlcjE2MzQ1NTIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16345521?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Hellmonk",
+      "html_url": "https://github.com/Hellmonk",
+      "followers_url": "https://api.github.com/users/Hellmonk/followers",
+      "following_url": "https://api.github.com/users/Hellmonk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Hellmonk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Hellmonk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Hellmonk/subscriptions",
+      "organizations_url": "https://api.github.com/users/Hellmonk/orgs",
+      "repos_url": "https://api.github.com/users/Hellmonk/repos",
+      "events_url": "https://api.github.com/users/Hellmonk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Hellmonk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4041783d51fcdde688e5aec0e7d98ae648a356ea",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/4041783d51fcdde688e5aec0e7d98ae648a356ea",
+        "html_url": "https://github.com/crawl/crawl/commit/4041783d51fcdde688e5aec0e7d98ae648a356ea"
+      }
+    ]
+  },
+  {
+    "sha": "4041783d51fcdde688e5aec0e7d98ae648a356ea",
+    "node_id": "C_kwDOAV-JftoAKDQwNDE3ODNkNTFmY2RkZTY4OGU1YWVjMGU3ZDk4YWU2NDhhMzU2ZWE",
+    "commit": {
+      "author": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-21T22:16:08Z"
+      },
+      "committer": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-21T22:21:44Z"
+      },
+      "message": "Fix monsters refusing to break LoS of the player while pathing (Ogregutan)\n\nAn oversight in 63d7330 meant that monsters which currently had LoS to the\nplayer would refuse to leave it, even if the only means of approaching the\nplayer required stepping out of LoS. (This was most common to see in\nsituations involving glass or other transparent barriers, but I assume not\nthe only place it could happen.)",
+      "tree": {
+        "sha": "b2fee9125091c8159383411de8035d5a5837f480",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/b2fee9125091c8159383411de8035d5a5837f480"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/4041783d51fcdde688e5aec0e7d98ae648a356ea",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/4041783d51fcdde688e5aec0e7d98ae648a356ea",
+    "html_url": "https://github.com/crawl/crawl/commit/4041783d51fcdde688e5aec0e7d98ae648a356ea",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/4041783d51fcdde688e5aec0e7d98ae648a356ea/comments",
+    "author": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+        "html_url": "https://github.com/crawl/crawl/commit/65447b6241bde9ef5d95ee0022e8f05ea6f306fd"
+      }
+    ]
+  },
+  {
+    "sha": "65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+    "node_id": "C_kwDOAV-JftoAKDY1NDQ3YjYyNDFiZGU5ZWY1ZDk1ZWUwMDIyZThmMDVlYTZmMzA2ZmQ",
+    "commit": {
+      "author": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-21T21:59:38Z"
+      },
+      "committer": {
+        "name": "DracoOmega",
+        "email": "draco.omega.dcss.dev@gmail.com",
+        "date": "2026-12-21T22:21:44Z"
+      },
+      "message": "Fix some confusing (and buggy) organization to confusing touch attacks\n\nSPWPN_CONFUSION was (confusingly) used by both the Confusing Touch spell\nand fungus form's melee attacks, despite operating by entirely different\nformulas and criteria. It also referenced a melee_confuse_chance() function\nwhich was much less general than claimed (the comment still said it was\nused by Confusing Touch and SPWPN_CHAOS, despite being used by neither for\nyears). There was also support for monsters using it, even though none\ncould.\n\nThis refactors the two of them to use different fake brands internally,\nSPWPN_CONFUSING_TOUCH and SPWPN_CONFUSING_SPORES.\n\nThis also fixes a long-standing bug (first introduced when Confusing Touch\nwas made to no longer check HD by 28aa74e) where fungus form's chance to\nconfuse was inverted (ie: the lower your success chance was supposed to be,\nthe higher it was in reality. At an extreme, this meant a 94% chance to\nconfuse Antaeus instead of a 6% chance - though against many early\nmonsters, nearly the opposite was true)",
+      "tree": {
+        "sha": "6ef982520c18b7471288b447bc2a2d6797944280",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/6ef982520c18b7471288b447bc2a2d6797944280"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+    "html_url": "https://github.com/crawl/crawl/commit/65447b6241bde9ef5d95ee0022e8f05ea6f306fd",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/65447b6241bde9ef5d95ee0022e8f05ea6f306fd/comments",
+    "author": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "DracoOmega",
+      "id": 12538566,
+      "node_id": "MDQ6VXNlcjEyNTM4NTY2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12538566?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DracoOmega",
+      "html_url": "https://github.com/DracoOmega",
+      "followers_url": "https://api.github.com/users/DracoOmega/followers",
+      "following_url": "https://api.github.com/users/DracoOmega/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DracoOmega/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DracoOmega/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DracoOmega/subscriptions",
+      "organizations_url": "https://api.github.com/users/DracoOmega/orgs",
+      "repos_url": "https://api.github.com/users/DracoOmega/repos",
+      "events_url": "https://api.github.com/users/DracoOmega/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DracoOmega/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+        "html_url": "https://github.com/crawl/crawl/commit/669c4a0d171dba8d2bb0c4dbe70373f34f04841b"
+      }
+    ]
+  },
+  {
+    "sha": "669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+    "node_id": "C_kwDOAV-JftoAKDY2OWM0YTBkMTcxZGJhOGQyYmIwYzRkYmU3MDM3M2YzNGYwNDg0MWI",
+    "commit": {
+      "author": {
+        "name": "Draconius",
+        "email": "Draconius0013@gmail.com",
+        "date": "2026-12-21T22:08:38Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-12-21T22:08:38Z"
+      },
+      "message": "Add \"genus: angel\" to Fravashi (#5603)\n\nAs the commit adding Fravashi notes, these are considered 'A'ngels among\nthe other DCSS angels - this corrects what I assume to be an oversight\nduring creation.",
+      "tree": {
+        "sha": "94aff374dd2ce6e1a269a7ba2eaedade9ab8e536",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/94aff374dd2ce6e1a269a7ba2eaedade9ab8e536"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKaNmCRC1aQ7uu5UhlAAATuoQABkkmjNNiBPrkhoHGbgzRjIB\nPQh8eMRhLbBiG0ujmkQDIdlG6swzhmPL1ZrpMGY+kEbjQWr9T5oKTumXG3C5cS0K\noXYYbVz00SDTyiNZd6X2vQQvqVnHcKARruxuXHIHE0eHa099PlYrBP7MNuyqry0M\nHKT5johgsxScqcUWtGbZ7tg2Ucam9fDhnwWatGTNmfF+u/mzqJcE5F/ty1J510At\nrTOoHjoxVaAi/iHKJTlTROhg529BiBGBXYePvdbLMUhIBJ1jRdXocFX3zBE1qvXa\nIcqrFiEbdD2YNe9pGwYJP4gmQk5NnFExOXh56HzfTleVc4vDoQE03unJnIV2Cr4B\nEEmczcvtTZUUvcsss9ILVZRJ2N/KrlCFYoNy8NOa0bbRkfmHAJaKzqccAcUUzu7b\niTUKsqkuQfPj7dghl43h4WIBMSaJWUFnncgPkT3uiraen/Ur/MYglzYSAUg5y1P0\nHEPIFQ/71D16X7E05SvtvYW1k0U6D174Bh4l6apPBeRp1ax9MzmwHvRPyQyqKUGB\nZFeSujzExptvKwnrSbNRI9h4Ph7+P3ihI63kSfWbMRAP8YPRWoBaSU4tYCUimT8c\nYbua5ETuzWAkv5JQzikTm8rO05eZnf46yWnfIyqGYgGAR4pCYIPOBmVS3ohRiJRw\n90z1ocsojhQHlDStezGU\n=rdMR\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 94aff374dd2ce6e1a269a7ba2eaedade9ab8e536\nparent 6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8\nauthor Draconius <Draconius0013@gmail.com> 1797890918 +1300\ncommitter GitHub <noreply@github.com> 1797890918 -0600\n\nAdd \"genus: angel\" to Fravashi (#5603)\n\nAs the commit adding Fravashi notes, these are considered 'A'ngels among\nthe other DCSS angels - this corrects what I assume to be an oversight\nduring creation.",
+        "verified_at": "2026-12-21T22:08:39Z"
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+    "html_url": "https://github.com/crawl/crawl/commit/669c4a0d171dba8d2bb0c4dbe70373f34f04841b",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/669c4a0d171dba8d2bb0c4dbe70373f34f04841b/comments",
+    "author": {
+      "login": "DraconiusHC",
+      "id": 296461395,
+      "node_id": "U_kgDOEaukUw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/296461395?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/DraconiusHC",
+      "html_url": "https://github.com/DraconiusHC",
+      "followers_url": "https://api.github.com/users/DraconiusHC/followers",
+      "following_url": "https://api.github.com/users/DraconiusHC/following{/other_user}",
+      "gists_url": "https://api.github.com/users/DraconiusHC/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/DraconiusHC/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/DraconiusHC/subscriptions",
+      "organizations_url": "https://api.github.com/users/DraconiusHC/orgs",
+      "repos_url": "https://api.github.com/users/DraconiusHC/repos",
+      "events_url": "https://api.github.com/users/DraconiusHC/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/DraconiusHC/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+        "html_url": "https://github.com/crawl/crawl/commit/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8"
+      }
+    ]
+  },
+  {
+    "sha": "6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+    "node_id": "C_kwDOAV-JftoAKDZlNGJlYjFjNWJjYTRjNWZmMGFmOWI0ZWJmNTQ5NWJjZjJmNTVkZDg",
+    "commit": {
+      "author": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-21T18:52:17Z"
+      },
+      "committer": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-21T22:05:14Z"
+      },
+      "message": "Update charm spell description",
+      "tree": {
+        "sha": "36b182203d135cd084c6b7af6519865f1fbf948a",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/36b182203d135cd084c6b7af6519865f1fbf948a"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+    "html_url": "https://github.com/crawl/crawl/commit/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/6e4beb1c5bca4c5ff0af9b4ebf5495bcf2f55dd8/comments",
+    "author": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a452a1104415bd79c278cdb11cc062814e9a776e",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/a452a1104415bd79c278cdb11cc062814e9a776e",
+        "html_url": "https://github.com/crawl/crawl/commit/a452a1104415bd79c278cdb11cc062814e9a776e"
+      }
+    ]
+  },
+  {
+    "sha": "a452a1104415bd79c278cdb11cc062814e9a776e",
+    "node_id": "C_kwDOAV-JftoAKGE0NTJhMTEwNDQxNWJkNzljMjc4Y2RiMTFjYzA2MjgxNGU5YTc3NmU",
+    "commit": {
+      "author": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-19T17:43:04Z"
+      },
+      "committer": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-21T22:05:14Z"
+      },
+      "message": "Adjust a comment",
+      "tree": {
+        "sha": "af5131e9c84552a2df649e6f9f9736fc2caf41a5",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/af5131e9c84552a2df649e6f9f9736fc2caf41a5"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/a452a1104415bd79c278cdb11cc062814e9a776e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/a452a1104415bd79c278cdb11cc062814e9a776e",
+    "html_url": "https://github.com/crawl/crawl/commit/a452a1104415bd79c278cdb11cc062814e9a776e",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/a452a1104415bd79c278cdb11cc062814e9a776e/comments",
+    "author": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "05e87bccb817418f8e59adac44591bd2be0c81c5",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/05e87bccb817418f8e59adac44591bd2be0c81c5",
+        "html_url": "https://github.com/crawl/crawl/commit/05e87bccb817418f8e59adac44591bd2be0c81c5"
+      }
+    ]
+  },
+  {
+    "sha": "05e87bccb817418f8e59adac44591bd2be0c81c5",
+    "node_id": "C_kwDOAV-JftoAKDA1ZTg3YmNjYjgxNzQxOGY4ZTU5YWRhYzQ0NTkxYmQyYmUwYzgxYzU",
+    "commit": {
+      "author": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-19T12:31:49Z"
+      },
+      "committer": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-21T22:05:14Z"
+      },
+      "message": "Update options_guide\n\n\"Dissecting\" as a long action has been gone for a little while.",
+      "tree": {
+        "sha": "27b7170edca2d928869473267801ae8c60364605",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/27b7170edca2d928869473267801ae8c60364605"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/05e87bccb817418f8e59adac44591bd2be0c81c5",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/05e87bccb817418f8e59adac44591bd2be0c81c5",
+    "html_url": "https://github.com/crawl/crawl/commit/05e87bccb817418f8e59adac44591bd2be0c81c5",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/05e87bccb817418f8e59adac44591bd2be0c81c5/comments",
+    "author": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "46483e426800333d3002e04de591370ca61c50ba",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/46483e426800333d3002e04de591370ca61c50ba",
+        "html_url": "https://github.com/crawl/crawl/commit/46483e426800333d3002e04de591370ca61c50ba"
+      }
+    ]
+  },
+  {
+    "sha": "46483e426800333d3002e04de591370ca61c50ba",
+    "node_id": "C_kwDOAV-JftoAKDQ2NDgzZTQyNjgwMDMzM2QzMDAyZTA0ZGU1OTEzNzBjYTYxYzUwYmE",
+    "commit": {
+      "author": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-19T12:25:45Z"
+      },
+      "committer": {
+        "name": "kate",
+        "email": "601195+semitonal@users.noreply.github.com",
+        "date": "2026-12-21T22:05:14Z"
+      },
+      "message": "Remove some unused cursed item handling\n\nIncluding the ability to sort items by curse status - this did technically\nstill do something for Ashenzari bound items but is unlikely to be useful.",
+      "tree": {
+        "sha": "26f3dfc6ff257862087afb600000aa57c4baf350",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/26f3dfc6ff257862087afb600000aa57c4baf350"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/46483e426800333d3002e04de591370ca61c50ba",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/46483e426800333d3002e04de591370ca61c50ba",
+    "html_url": "https://github.com/crawl/crawl/commit/46483e426800333d3002e04de591370ca61c50ba",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/46483e426800333d3002e04de591370ca61c50ba/comments",
+    "author": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "semitonal",
+      "id": 601195,
+      "node_id": "MDQ6VXNlcjYwMTE5NQ==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/601195?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/semitonal",
+      "html_url": "https://github.com/semitonal",
+      "followers_url": "https://api.github.com/users/semitonal/followers",
+      "following_url": "https://api.github.com/users/semitonal/following{/other_user}",
+      "gists_url": "https://api.github.com/users/semitonal/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/semitonal/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/semitonal/subscriptions",
+      "organizations_url": "https://api.github.com/users/semitonal/orgs",
+      "repos_url": "https://api.github.com/users/semitonal/repos",
+      "events_url": "https://api.github.com/users/semitonal/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/semitonal/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4030ad75836a29051fedb334a35a60574625e000",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/4030ad75836a29051fedb334a35a60574625e000",
+        "html_url": "https://github.com/crawl/crawl/commit/4030ad75836a29051fedb334a35a60574625e000"
+      }
+    ]
+  },
+  {
+    "sha": "4030ad75836a29051fedb334a35a60574625e000",
+    "node_id": "C_kwDOAV-JftoAKDQwMzBhZDc1ODM2YTI5MDUxZmVkYjMzNGEzNWE2MDU3NDYyNWUwMDA",
+    "commit": {
+      "author": {
+        "name": "hellmonk",
+        "email": "nldehaan91@gmail.com",
+        "date": "2026-12-21T21:56:26Z"
+      },
+      "committer": {
+        "name": "hellmonk",
+        "email": "nldehaan91@gmail.com",
+        "date": "2026-12-21T21:56:26Z"
+      },
+      "message": "Standardize talisman equip delay\n\nA spurious turn_is_over caused taking off or swapping talismans to take 5 turns\nwhile equipping one only took 4. Intended behavior is 5 turns in all cases, so\nwe remove the turn_is_over and increase TransformDelay's delay by 1.",
+      "tree": {
+        "sha": "5cba3554e398cb5ea74b902140a56991f4c0b319",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/5cba3554e398cb5ea74b902140a56991f4c0b319"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/4030ad75836a29051fedb334a35a60574625e000",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/4030ad75836a29051fedb334a35a60574625e000",
+    "html_url": "https://github.com/crawl/crawl/commit/4030ad75836a29051fedb334a35a60574625e000",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/4030ad75836a29051fedb334a35a60574625e000/comments",
+    "author": {
+      "login": "Hellmonk",
+      "id": 16345521,
+      "node_id": "MDQ6VXNlcjE2MzQ1NTIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16345521?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Hellmonk",
+      "html_url": "https://github.com/Hellmonk",
+      "followers_url": "https://api.github.com/users/Hellmonk/followers",
+      "following_url": "https://api.github.com/users/Hellmonk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Hellmonk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Hellmonk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Hellmonk/subscriptions",
+      "organizations_url": "https://api.github.com/users/Hellmonk/orgs",
+      "repos_url": "https://api.github.com/users/Hellmonk/repos",
+      "events_url": "https://api.github.com/users/Hellmonk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Hellmonk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Hellmonk",
+      "id": 16345521,
+      "node_id": "MDQ6VXNlcjE2MzQ1NTIx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16345521?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Hellmonk",
+      "html_url": "https://github.com/Hellmonk",
+      "followers_url": "https://api.github.com/users/Hellmonk/followers",
+      "following_url": "https://api.github.com/users/Hellmonk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Hellmonk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Hellmonk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Hellmonk/subscriptions",
+      "organizations_url": "https://api.github.com/users/Hellmonk/orgs",
+      "repos_url": "https://api.github.com/users/Hellmonk/repos",
+      "events_url": "https://api.github.com/users/Hellmonk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Hellmonk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+        "html_url": "https://github.com/crawl/crawl/commit/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2"
+      }
+    ]
+  },
+  {
+    "sha": "8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+    "node_id": "C_kwDOAV-JftoAKDgzNTFmMjhkYzdlMWVmY2ExYjZkMTdhNTNjMDZmMWU2YTg1ODUyYTI",
+    "commit": {
+      "author": {
+        "name": "Waylon Cude",
+        "email": "waylon.cude@finzdani.net",
+        "date": "2026-01-15T20:11:47Z"
+      },
+      "committer": {
+        "name": "Nikolai Lavsky",
+        "email": "3328424+nlavsky@users.noreply.github.com",
+        "date": "2026-12-21T19:47:09Z"
+      },
+      "message": "fix: a missing async event loop for Python 3.14+ (#5027)\n\nThis causes crashes on newer versions of Python because the event loop\nis not already created for the child process. Previous versions of\nPython would silently create an async loop, but now we have to do it\nmanually to prevent crashing.\n\nSee https://docs.python.org/3.14/whatsnew/3.14.html#id10 for details.\n\n[Committer's note: moved the code, reworded commit title and message.\nFixes #5027.\nResolves #5028.]",
+      "tree": {
+        "sha": "fea3dbbf5f227773a8e2038c2f9f2ff5d6061a36",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/fea3dbbf5f227773a8e2038c2f9f2ff5d6061a36"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+    "html_url": "https://github.com/crawl/crawl/commit/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/8351f28dc7e1efca1b6d17a53c06f1e6a85852a2/comments",
+    "author": {
+      "login": "waylon531",
+      "id": 1129192,
+      "node_id": "MDQ6VXNlcjExMjkxOTI=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1129192?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/waylon531",
+      "html_url": "https://github.com/waylon531",
+      "followers_url": "https://api.github.com/users/waylon531/followers",
+      "following_url": "https://api.github.com/users/waylon531/following{/other_user}",
+      "gists_url": "https://api.github.com/users/waylon531/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/waylon531/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/waylon531/subscriptions",
+      "organizations_url": "https://api.github.com/users/waylon531/orgs",
+      "repos_url": "https://api.github.com/users/waylon531/repos",
+      "events_url": "https://api.github.com/users/waylon531/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/waylon531/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "nlavsky",
+      "id": 3328424,
+      "node_id": "MDQ6VXNlcjMzMjg0MjQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3328424?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/nlavsky",
+      "html_url": "https://github.com/nlavsky",
+      "followers_url": "https://api.github.com/users/nlavsky/followers",
+      "following_url": "https://api.github.com/users/nlavsky/following{/other_user}",
+      "gists_url": "https://api.github.com/users/nlavsky/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/nlavsky/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/nlavsky/subscriptions",
+      "organizations_url": "https://api.github.com/users/nlavsky/orgs",
+      "repos_url": "https://api.github.com/users/nlavsky/repos",
+      "events_url": "https://api.github.com/users/nlavsky/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/nlavsky/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+        "html_url": "https://github.com/crawl/crawl/commit/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb"
+      }
+    ]
+  },
+  {
+    "sha": "e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+    "node_id": "C_kwDOAV-JftoAKGUxOTY5M2Q2YWM3MmU5YjQ3M2E5ZGYwNDlhMjM3Y2EyZmNmY2ZjYmI",
+    "commit": {
+      "author": {
+        "name": "gammafunk",
+        "email": "gammafunk@gmail.com",
+        "date": "2026-12-13T01:53:10Z"
+      },
+      "committer": {
+        "name": "gammafunk",
+        "email": "gammafunk@gmail.com",
+        "date": "2026-12-21T15:36:42Z"
+      },
+      "message": "Improvments to the clua monster API\n\nmonster.get_monster_at() previously couldn't return player map knowledge\nof monsters for monsters out of LOS. Nor could it return information\nabout sensed invisible monsters under the new monster invisibility\nsystem. This commit updates the function to allow retrieving map\nknowledge of monsters in both cases. Sensed invisibile monsters with\neither a known or last known position will now have their monster info\nreturned by get_monster_at() at the relevant position. The moninfo\n:is(\"known_invis\"), :is(\"remembered_invis\"), and :flags() method calls\ncan be used to differentiate these two classes of invisible monsters.\n\nThe new monster.get_remembered_monsters() function returns an array of\nmonster info objects for all remembered invisible monsters for the\nplayer's current position. This includes monsters without a last known\nposition. The monster info objects for positionless monsters will return\nnil values for their x_pos(), y_pos(), and pos() methods.\n\nFinally, I've removed the view.invisible_monster() clua function, since\nthe data this function checks is no longer used in the sense it previous\nwas. It will return true for a known invisible monster, but not for a\nremembered one. Since monster.get_monster_at() can provide this\ninformation, we don't need separate functions in the view library to\ncheck this data.",
+      "tree": {
+        "sha": "aaedab1e1754f086671ef3b40ccbce2c6a571aa7",
+        "url": "https://api.github.com/repos/crawl/crawl/git/trees/aaedab1e1754f086671ef3b40ccbce2c6a571aa7"
+      },
+      "url": "https://api.github.com/repos/crawl/crawl/git/commits/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/crawl/crawl/commits/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+    "html_url": "https://github.com/crawl/crawl/commit/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb",
+    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/e19693d6ac72e9b473a9df049a237ca2fcfcfcbb/comments",
+    "author": {
+      "login": "gammafunk",
+      "id": 6548464,
+      "node_id": "MDQ6VXNlcjY1NDg0NjQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6548464?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/gammafunk",
+      "html_url": "https://github.com/gammafunk",
+      "followers_url": "https://api.github.com/users/gammafunk/followers",
+      "following_url": "https://api.github.com/users/gammafunk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/gammafunk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/gammafunk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/gammafunk/subscriptions",
+      "organizations_url": "https://api.github.com/users/gammafunk/orgs",
+      "repos_url": "https://api.github.com/users/gammafunk/repos",
+      "events_url": "https://api.github.com/users/gammafunk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/gammafunk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "gammafunk",
+      "id": 6548464,
+      "node_id": "MDQ6VXNlcjY1NDg0NjQ=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6548464?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/gammafunk",
+      "html_url": "https://github.com/gammafunk",
+      "followers_url": "https://api.github.com/users/gammafunk/followers",
+      "following_url": "https://api.github.com/users/gammafunk/following{/other_user}",
+      "gists_url": "https://api.github.com/users/gammafunk/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/gammafunk/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/gammafunk/subscriptions",
+      "organizations_url": "https://api.github.com/users/gammafunk/orgs",
+      "repos_url": "https://api.github.com/users/gammafunk/repos",
+      "events_url": "https://api.github.com/users/gammafunk/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/gammafunk/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a5c2b94c01228aa196618b559483e1bc1d193272",
+        "url": "https://api.github.com/repos/crawl/crawl/commits/a5c2b94c01228aa196618b559483e1bc1d193272",
+        "html_url": "https://github.com/crawl/crawl/commit/a5c2b94c01228aa196618b559483e1bc1d193272"
+      }
+    ]
+  },
+  {
     "sha": "a5c2b94c01228aa196618b559483e1bc1d193272",
     "node_id": "C_kwDOAV-JftoAKGE1YzJiOTRjMDEyMjhhYTE5NjYxOGI1NTk0ODNlMWJjMWQxOTMyNzI",
     "commit": {
@@ -7294,908 +8196,6 @@
         "sha": "579bf62abfc0accd37f25c5df7d2ca0af188a916",
         "url": "https://api.github.com/repos/crawl/crawl/commits/579bf62abfc0accd37f25c5df7d2ca0af188a916",
         "html_url": "https://github.com/crawl/crawl/commit/579bf62abfc0accd37f25c5df7d2ca0af188a916"
-      }
-    ]
-  },
-  {
-    "sha": "579bf62abfc0accd37f25c5df7d2ca0af188a916",
-    "node_id": "C_kwDOAV-JftoAKDU3OWJmNjJhYmZjMGFjY2QzN2YyNWM1ZGY3ZDJjYTBhZjE4OGE5MTY",
-    "commit": {
-      "author": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T22:14:36Z"
-      },
-      "committer": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T22:14:36Z"
-      },
-      "message": "Troll leather armour tile additions and tweaks\n\nAs Odds pointed out, after ea936a0 deep troll leather armour and iron troll\nleather armour lost its tile appearance after being enchanted, gaining the\ndefault troll leather armour appearance. Even prior to this or bd47c4f,\nenchanted troll leather armour drops in vaults failed to show them being\nany different from mundane troll leather due to a lack of such provided\nback in 7bed746. This commit fixes this up with some quick new tiles of\nmine made by modifying Bloax's troll leather armour (and helping with\ncontrast and palettes on the base tiles both there and the deep / iron\ntroll leather armour tiles added in 7bed746), providing new floor tiles for\nmagic troll leather armour as well as tiles for enchanting troll leather\narmour drops from deep trolls and iron trolls.",
-      "tree": {
-        "sha": "348538af6c000968676c1682ce56ae3e64f4e36c",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/348538af6c000968676c1682ce56ae3e64f4e36c"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/579bf62abfc0accd37f25c5df7d2ca0af188a916",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/579bf62abfc0accd37f25c5df7d2ca0af188a916",
-    "html_url": "https://github.com/crawl/crawl/commit/579bf62abfc0accd37f25c5df7d2ca0af188a916",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/579bf62abfc0accd37f25c5df7d2ca0af188a916/comments",
-    "author": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-        "html_url": "https://github.com/crawl/crawl/commit/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610"
-      }
-    ]
-  },
-  {
-    "sha": "cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-    "node_id": "C_kwDOAV-JftoAKGNiNGU2Mjg0OGJkNjVhOGRhYmQyMDNhM2E1YThmYjgyYmEyZTk2MTA",
-    "commit": {
-      "author": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T16:21:34Z"
-      },
-      "committer": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T16:39:40Z"
-      },
-      "message": "Fix damage from ranged rampage\n\nWhen rampaging and doing a point-blank shot, damage was not being\nproperly reduced (to the delight of ranged spriggans who enjoy up-close\nfighting)",
-      "tree": {
-        "sha": "18279dc67ced1044a89e3f4e64ca58c8b843a0a4",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/18279dc67ced1044a89e3f4e64ca58c8b843a0a4"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-    "html_url": "https://github.com/crawl/crawl/commit/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/cb4e62848bd65a8dabd203a3a5a8fb82ba2e9610/comments",
-    "author": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "b7f89789a8a689d093b829a3d609fce69ca419f2",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/b7f89789a8a689d093b829a3d609fce69ca419f2",
-        "html_url": "https://github.com/crawl/crawl/commit/b7f89789a8a689d093b829a3d609fce69ca419f2"
-      }
-    ]
-  },
-  {
-    "sha": "b7f89789a8a689d093b829a3d609fce69ca419f2",
-    "node_id": "C_kwDOAV-JftoAKGI3Zjg5Nzg5YThhNjg5ZDA5M2I4MjlhM2Q2MDlmY2U2OWNhNDE5ZjI",
-    "commit": {
-      "author": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T14:21:00Z"
-      },
-      "committer": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T16:14:04Z"
-      },
-      "message": "Do warnings for rampage attacks before movement (Namsan)\n\nBefore this, autoinscribe let the player rampage (including across the\nscreen with the seven league boots) or stampede, and then cancel the\nattack.\n\nAlso, fix wielded weapon checks when attacking invisible monsters the\nplayer is aware of (replace a visibility check).\n\nThis does not fix the same problem for various other checks (e.g. for\ncertain unrands), which are a bit harder to fix and less exploitable.",
-      "tree": {
-        "sha": "8db159ac654a899fba264d5c39e388decd373249",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/8db159ac654a899fba264d5c39e388decd373249"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/b7f89789a8a689d093b829a3d609fce69ca419f2",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/b7f89789a8a689d093b829a3d609fce69ca419f2",
-    "html_url": "https://github.com/crawl/crawl/commit/b7f89789a8a689d093b829a3d609fce69ca419f2",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/b7f89789a8a689d093b829a3d609fce69ca419f2/comments",
-    "author": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "f97818a4c368b4ed80bca00fbdb46e56d3140854",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/f97818a4c368b4ed80bca00fbdb46e56d3140854",
-        "html_url": "https://github.com/crawl/crawl/commit/f97818a4c368b4ed80bca00fbdb46e56d3140854"
-      }
-    ]
-  },
-  {
-    "sha": "f97818a4c368b4ed80bca00fbdb46e56d3140854",
-    "node_id": "C_kwDOAV-JftoAKGY5NzgxOGE0YzM2OGI0ZWQ4MGJjYTAwZmJkYjQ2ZTU2ZDMxNDA4NTQ",
-    "commit": {
-      "author": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T15:23:12Z"
-      },
-      "committer": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T15:59:46Z"
-      },
-      "message": "Don't autoswitch weapons after rampaging or stampeding",
-      "tree": {
-        "sha": "0da4f679b2e110b9073dc5ce46a662f437775c59",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/0da4f679b2e110b9073dc5ce46a662f437775c59"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/f97818a4c368b4ed80bca00fbdb46e56d3140854",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/f97818a4c368b4ed80bca00fbdb46e56d3140854",
-    "html_url": "https://github.com/crawl/crawl/commit/f97818a4c368b4ed80bca00fbdb46e56d3140854",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/f97818a4c368b4ed80bca00fbdb46e56d3140854/comments",
-    "author": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "523f0b520e47e4983a20194955b4949c851f5af3",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/523f0b520e47e4983a20194955b4949c851f5af3",
-        "html_url": "https://github.com/crawl/crawl/commit/523f0b520e47e4983a20194955b4949c851f5af3"
-      }
-    ]
-  },
-  {
-    "sha": "523f0b520e47e4983a20194955b4949c851f5af3",
-    "node_id": "C_kwDOAV-JftoAKDUyM2YwYjUyMGU0N2U0OTgzYTIwMTk0OTU1YjQ5NDljODUxZjVhZjM",
-    "commit": {
-      "author": {
-        "name": "David Lawrence Ramsey",
-        "email": "pooka109@gmail.com",
-        "date": "2026-11-21T13:33:07Z"
-      },
-      "committer": {
-        "name": "David Lawrence Ramsey",
-        "email": "pooka109@gmail.com",
-        "date": "2026-11-21T13:33:07Z"
-      },
-      "message": "Fix spelling.",
-      "tree": {
-        "sha": "9c442eb7fecc44b6925a8d6d1133536a81d4d50d",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/9c442eb7fecc44b6925a8d6d1133536a81d4d50d"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/523f0b520e47e4983a20194955b4949c851f5af3",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/523f0b520e47e4983a20194955b4949c851f5af3",
-    "html_url": "https://github.com/crawl/crawl/commit/523f0b520e47e4983a20194955b4949c851f5af3",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/523f0b520e47e4983a20194955b4949c851f5af3/comments",
-    "author": {
-      "login": "pooka109",
-      "id": 7695641,
-      "node_id": "MDQ6VXNlcjc2OTU2NDE=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7695641?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/pooka109",
-      "html_url": "https://github.com/pooka109",
-      "followers_url": "https://api.github.com/users/pooka109/followers",
-      "following_url": "https://api.github.com/users/pooka109/following{/other_user}",
-      "gists_url": "https://api.github.com/users/pooka109/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/pooka109/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/pooka109/subscriptions",
-      "organizations_url": "https://api.github.com/users/pooka109/orgs",
-      "repos_url": "https://api.github.com/users/pooka109/repos",
-      "events_url": "https://api.github.com/users/pooka109/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/pooka109/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "pooka109",
-      "id": 7695641,
-      "node_id": "MDQ6VXNlcjc2OTU2NDE=",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7695641?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/pooka109",
-      "html_url": "https://github.com/pooka109",
-      "followers_url": "https://api.github.com/users/pooka109/followers",
-      "following_url": "https://api.github.com/users/pooka109/following{/other_user}",
-      "gists_url": "https://api.github.com/users/pooka109/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/pooka109/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/pooka109/subscriptions",
-      "organizations_url": "https://api.github.com/users/pooka109/orgs",
-      "repos_url": "https://api.github.com/users/pooka109/repos",
-      "events_url": "https://api.github.com/users/pooka109/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/pooka109/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-        "html_url": "https://github.com/crawl/crawl/commit/006dc6a18730b2c289033ec7bfaf7be4c04a5d18"
-      }
-    ]
-  },
-  {
-    "sha": "006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-    "node_id": "C_kwDOAV-JftoAKDAwNmRjNmExODczMGIyYzI4OTAzM2VjN2JmYWY3YmU0YzA0YTVkMTg",
-    "commit": {
-      "author": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T10:14:38Z"
-      },
-      "committer": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T10:14:38Z"
-      },
-      "message": "Add some missing headers",
-      "tree": {
-        "sha": "cf9d99513653ae6bee9fe56204b46329d65c3c9b",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/cf9d99513653ae6bee9fe56204b46329d65c3c9b"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-    "html_url": "https://github.com/crawl/crawl/commit/006dc6a18730b2c289033ec7bfaf7be4c04a5d18",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/006dc6a18730b2c289033ec7bfaf7be4c04a5d18/comments",
-    "author": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-        "html_url": "https://github.com/crawl/crawl/commit/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88"
-      }
-    ]
-  },
-  {
-    "sha": "75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-    "node_id": "C_kwDOAV-JftoAKDc1ZTdiZjcyMmM0ZWU2YzBkMzdjYjk5ZDE4MjY1NWEyMWM1ZThiODg",
-    "commit": {
-      "author": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T08:22:11Z"
-      },
-      "committer": {
-        "name": "CrawlOdds",
-        "email": "crawlodds@gmail.com",
-        "date": "2026-11-21T08:22:39Z"
-      },
-      "message": "Only list actual mutations in the help menu (Quipyowert)\n\nNot talisman mutations, which errored when read.",
-      "tree": {
-        "sha": "f4838ead7030d38e5f05dd2176f832624deda8c8",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/f4838ead7030d38e5f05dd2176f832624deda8c8"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-    "html_url": "https://github.com/crawl/crawl/commit/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/75e7bf722c4ee6c0d37cb99d182655a21c5e8b88/comments",
-    "author": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "CrawlOdds",
-      "id": 23155525,
-      "node_id": "MDQ6VXNlcjIzMTU1NTI1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23155525?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/CrawlOdds",
-      "html_url": "https://github.com/CrawlOdds",
-      "followers_url": "https://api.github.com/users/CrawlOdds/followers",
-      "following_url": "https://api.github.com/users/CrawlOdds/following{/other_user}",
-      "gists_url": "https://api.github.com/users/CrawlOdds/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/CrawlOdds/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/CrawlOdds/subscriptions",
-      "organizations_url": "https://api.github.com/users/CrawlOdds/orgs",
-      "repos_url": "https://api.github.com/users/CrawlOdds/repos",
-      "events_url": "https://api.github.com/users/CrawlOdds/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/CrawlOdds/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "ef239a30155a70e3619b1304ebd735e8e8409f57",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/ef239a30155a70e3619b1304ebd735e8e8409f57",
-        "html_url": "https://github.com/crawl/crawl/commit/ef239a30155a70e3619b1304ebd735e8e8409f57"
-      }
-    ]
-  },
-  {
-    "sha": "ef239a30155a70e3619b1304ebd735e8e8409f57",
-    "node_id": "C_kwDOAV-JftoAKGVmMjM5YTMwMTU1YTcwZTM2MTliMTMwNGViZDczNWU4ZTg0MDlmNTc",
-    "commit": {
-      "author": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T04:08:51Z"
-      },
-      "committer": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T05:44:36Z"
-      },
-      "message": "Changelog update through ea936a0\n\n0.35 might get some more tiles during feature freeze, but this should be\nabout it for meaningful features for the version.",
-      "tree": {
-        "sha": "e1d1a386f9b83ae031a27e030e0c27332eeb54d5",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/e1d1a386f9b83ae031a27e030e0c27332eeb54d5"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/ef239a30155a70e3619b1304ebd735e8e8409f57",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/ef239a30155a70e3619b1304ebd735e8e8409f57",
-    "html_url": "https://github.com/crawl/crawl/commit/ef239a30155a70e3619b1304ebd735e8e8409f57",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/ef239a30155a70e3619b1304ebd735e8e8409f57/comments",
-    "author": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "ea936a0fb2f2813128748bf45c80a2c16957259d",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/ea936a0fb2f2813128748bf45c80a2c16957259d",
-        "html_url": "https://github.com/crawl/crawl/commit/ea936a0fb2f2813128748bf45c80a2c16957259d"
-      }
-    ]
-  },
-  {
-    "sha": "ea936a0fb2f2813128748bf45c80a2c16957259d",
-    "node_id": "C_kwDOAV-JftoAKGVhOTM2YTBmYjJmMjgxMzEyODc0OGJmNDVjODBhMmMxNjk1NzI1OWQ",
-    "commit": {
-      "author": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T03:20:10Z"
-      },
-      "committer": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T03:20:10Z"
-      },
-      "message": "New enchant-armour-only tiles for helmets\n\nbd47c4f making equipment change in appearance when enchanted isn't a bad\nprinciple at all for weapons or various forms of body armour, but\ndistractingly changes the visual designs entirely for various shields and\nauxillary armour tiles. While there is precedent for this with e.g.\nAshenzari's equipment binding, I personally feel like a given scroll of\nenchant armour completely changing the shape of equipment pushes what\nI'd expect just +1 AC to be conveyed as, especially in contrast to other\nequipment tile changes not being nearly as dramatic. There is also not\na full suite of current tiles available to match every mundane design to\ncorresponding ego tiles, either, with only some of e.g. helmets matching\nbetween mundane and non-mundane helmet designs in the first place.\n\nAs such, this commit establishes a new precedent and provides new unique\ntiles without removing previous tiles or allowing one to distinguish\nunidentified enchanted versus ego equipment. These tiles are each a\nsimple black-and-gold modification done for roctavian's mundane helmet\ntiles, and will hopefully end up with more company between feature\nfreeze and version release.",
-      "tree": {
-        "sha": "4f43162fdbf6e837b16e406b63b37c4909e85f37",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/4f43162fdbf6e837b16e406b63b37c4909e85f37"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/ea936a0fb2f2813128748bf45c80a2c16957259d",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/ea936a0fb2f2813128748bf45c80a2c16957259d",
-    "html_url": "https://github.com/crawl/crawl/commit/ea936a0fb2f2813128748bf45c80a2c16957259d",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/ea936a0fb2f2813128748bf45c80a2c16957259d/comments",
-    "author": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "1c0633c36c003d2dea4d941bd232890ed6cf516f",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/1c0633c36c003d2dea4d941bd232890ed6cf516f",
-        "html_url": "https://github.com/crawl/crawl/commit/1c0633c36c003d2dea4d941bd232890ed6cf516f"
-      }
-    ]
-  },
-  {
-    "sha": "1c0633c36c003d2dea4d941bd232890ed6cf516f",
-    "node_id": "C_kwDOAV-JftoAKDFjMDYzM2MzNmMwMDNkMmRlYTRkOTQxYmQyMzI4OTBlZDZjZjUxNmY",
-    "commit": {
-      "author": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T02:45:33Z"
-      },
-      "committer": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T02:45:33Z"
-      },
-      "message": "New riddle talisman tiles (Rosstin)\n\nThis has been extracted from #5571 for being technically unrelated to that\nPR's thrust (of adding talisman randart tiles, which it has nearly\nfinished), to ensure at least one of the new tiles makes it in for the\nversion. This replaces my old placeholder riddle talisman tile with a new\none Rosstin drew as a more period-appropriate puzzle box design, which I\nhave edited in shading and colours. This commit also leaves the old\ntalisman tile and a new randart talisman option (also made by Rosstin\nand then reshaded + recoloured by me) in the rltiles/UNUSED folders, for\nwhen further PR and issue processing reaches fulfilling #5571, and\nalso clears out an extraneous CREDITS listing done in 9b2db74.",
-      "tree": {
-        "sha": "862e82e8f22fdf7f73aba2dc48414b4f75e1a2d0",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/862e82e8f22fdf7f73aba2dc48414b4f75e1a2d0"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/1c0633c36c003d2dea4d941bd232890ed6cf516f",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/1c0633c36c003d2dea4d941bd232890ed6cf516f",
-    "html_url": "https://github.com/crawl/crawl/commit/1c0633c36c003d2dea4d941bd232890ed6cf516f",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/1c0633c36c003d2dea4d941bd232890ed6cf516f/comments",
-    "author": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-        "html_url": "https://github.com/crawl/crawl/commit/5f40500d0d01377a5bc3d5a8836a7deb803a4528"
-      }
-    ]
-  },
-  {
-    "sha": "5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-    "node_id": "C_kwDOAV-JftoAKDVmNDA1MDBkMGQwMTM3N2E1YmMzZDVhODgzNmE3ZGViODAzYTQ1Mjg",
-    "commit": {
-      "author": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T01:30:38Z"
-      },
-      "committer": {
-        "name": "regret-index",
-        "email": "cloudofregret@hotmail.com",
-        "date": "2026-11-21T01:30:42Z"
-      },
-      "message": "Once more, try to properly prevent Zot:5 double-trapped entrances\n\nWhen 19588f4 first introduced the current weaker trap arrangement to\nprevent double-trapped corridors, it missed two spaces in the vault each\nadjacent to the new trap placement given over to the normal lung space,\nwhich has its minimum trap placement that could then block off both lower\nchambers again again. 7b3f77e tried to fix this, but accidentally used\nthe wrong glyphs that could also get a 1/61 chance to place traps after\nseveral other transformations: this commit uses the correct ones that\ndon't ever get random traps placed in them, which should solve this matter\nonce more.",
-      "tree": {
-        "sha": "a39aee05652e95bb112c381aa2668c4adad67fa8",
-        "url": "https://api.github.com/repos/crawl/crawl/git/trees/a39aee05652e95bb112c381aa2668c4adad67fa8"
-      },
-      "url": "https://api.github.com/repos/crawl/crawl/git/commits/5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/crawl/crawl/commits/5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-    "html_url": "https://github.com/crawl/crawl/commit/5f40500d0d01377a5bc3d5a8836a7deb803a4528",
-    "comments_url": "https://api.github.com/repos/crawl/crawl/commits/5f40500d0d01377a5bc3d5a8836a7deb803a4528/comments",
-    "author": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "regret-index",
-      "id": 17419504,
-      "node_id": "MDQ6VXNlcjE3NDE5NTA0",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17419504?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/regret-index",
-      "html_url": "https://github.com/regret-index",
-      "followers_url": "https://api.github.com/users/regret-index/followers",
-      "following_url": "https://api.github.com/users/regret-index/following{/other_user}",
-      "gists_url": "https://api.github.com/users/regret-index/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/regret-index/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/regret-index/subscriptions",
-      "organizations_url": "https://api.github.com/users/regret-index/orgs",
-      "repos_url": "https://api.github.com/users/regret-index/repos",
-      "events_url": "https://api.github.com/users/regret-index/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/regret-index/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "a455faf44524b2e68ca6f74a234a013292314658",
-        "url": "https://api.github.com/repos/crawl/crawl/commits/a455faf44524b2e68ca6f74a234a013292314658",
-        "html_url": "https://github.com/crawl/crawl/commit/a455faf44524b2e68ca6f74a234a013292314658"
       }
     ]
   }
